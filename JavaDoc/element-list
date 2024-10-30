@@ -1,0 +1,7 @@
+com.utp.epasamemvc
+com.utp.epasamemvc.config
+com.utp.epasamemvc.controller
+com.utp.epasamemvc.model
+com.utp.epasamemvc.repository
+com.utp.epasamemvc.security
+com.utp.epasamemvc.service
